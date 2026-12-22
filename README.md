@@ -71,15 +71,6 @@ Five hands-on projects built with **VS Code**, showing my step-by-step journey t
  ┗ 📄 README.md
 ```
 
-## ▶️ How to Run
-
-```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPO.git
-cd YOUR-REPO
-```
-
-Then open any project folder and double-click its HTML file. 🎉
-
 ## 🎯 What I Learned
 
 - ✅ Building pages with semantic HTML, forms, lists and tables
@@ -95,7 +86,7 @@ Then open any project folder and double-click its HTML file. 🎉
 
 [![GitHub](https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github)](https://github.com/YOUR-USERNAME)
 
-**Made with ❤️ by YOUR NAME**
+**Made with ❤️ by Mehul**
 
 ⭐ *If you like these projects, give this repository a star!* ⭐
 
