@@ -1,0 +1,31 @@
+:root { --red: #c1202b; --dark: #171313; --gold: #f4b41a; --cream: #fff8ec; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Lora', Georgia, serif; background: var(--cream); color: var(--dark); line-height: 1.7; }
+h1, h2, h3, nav { font-family: 'Montserrat', Arial, sans-serif; line-height: 1.25; }
+
+header { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 24px; padding: 18px; background: #fff; text-align: center; }
+.logo { width: 120px; }
+h1 { font-size: clamp(1.5rem, 4vw, 2.5rem); font-weight: 800; color: var(--red); }
+
+nav { position: sticky; top: 0; z-index: 1; display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; padding: 12px; background: var(--dark); border-bottom: 4px solid var(--gold); }
+nav a { color: #fff; text-decoration: none; font-weight: 600; padding: 8px 20px; border: 2px solid transparent; border-radius: 30px; transition: 0.3s; }
+nav a:hover, nav a:focus-visible { background: var(--gold); border-color: #fff; color: var(--dark); transform: translateY(-3px); }
+
+.hero { display: flex; align-items: flex-end; min-height: 560px; padding: 40px 6%; background: linear-gradient(transparent 35%, rgba(23,19,19,0.75)), url('images/campus-hero.webp') center / cover; }
+.welcome { max-width: 600px; padding: 24px 30px; background: var(--red); color: #fff; border-left: 8px solid var(--gold); border-radius: 0 16px 16px 0; }
+
+main { max-width: 1100px; margin: auto; padding: 0 20px; }
+main section { padding: 70px 0 10px; scroll-margin-top: 60px; }
+.title { font-size: 2rem; color: var(--red); margin-bottom: 24px; }
+.courses { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 30px; }
+.box { padding: 34px 26px; text-align: center; background: #fff; border: 2px solid var(--dark); border-top: 12px solid var(--red); border-radius: 60px 8px; box-shadow: 8px 8px 0 var(--gold); transition: 0.3s; }
+.box:hover { transform: translateY(-8px); }
+.box h3 { font-size: 1.5rem; margin-bottom: 10px; }
+
+.about { display: flex; flex-wrap: wrap; align-items: center; gap: 36px; padding-bottom: 70px !important; }
+.about img { flex: 1 1 320px; width: 100%; min-width: 0; border: 8px solid #fff; border-radius: 16px; box-shadow: -10px 10px 0 var(--red); }
+.about div { flex: 1 1 300px; }
+
+footer { padding: 40px 20px; text-align: center; background: var(--dark); color: #fff; border-top: 6px solid var(--red); scroll-margin-top: 60px; }
+footer h2 { color: var(--gold); margin-bottom: 8px; }
