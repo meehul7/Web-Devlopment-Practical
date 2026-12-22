@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mehul Rathore | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#home">Mehul Rathore</a>
+  <button id="menuBtn" aria-expanded="false">Menu</button>
+  <nav id="nav">
+    <a href="#home">Home</a><a href="#about">About Me</a><a href="#education">Education</a>
+    <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<main>
+<section id="home">
+  <div>
+    <h1>Hi, I’m Mehul Rathore</h1>
+    <p class="typed"><span id="typed">B.Tech CSE Student</span></p>
+    <p>I enjoy turning ideas into working software, one line of code at a time.</p>
+    <button class="btn" id="helloBtn">Say hello</button>
+    <a class="btn ghost" href="#projects">See my project</a>
+    <p id="message" aria-live="polite"></p>
+  </div>
+  <div class="photo">
+    <span>MR</span>
+    <img src="photo.jpg" alt="Mehul Rathore" onerror="this.remove()">
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>I am a B.Tech Computer Science and Engineering student at Rungta International Skills University, with a passion for technology and software.</p>
+  <p>I like understanding how things work and building them myself. I am currently strengthening my skills in Python and web development, and my goal is to create software that is simple, useful and solves real problems.</p>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="card">
+    <h3>B.Tech in Computer Science and Engineering</h3>
+    <p class="accent">Rungta International Skills University</p>
+    <p>Currently pursuing. Building a foundation in programming, problem solving and software development.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="grid">
+    <div class="card"><h3>Python</h3><p>Writing programs using logic, loops, conditions and functions.</p></div>
+    <div class="card"><h3>Web Development</h3><p>Creating responsive, interactive pages with HTML, CSS and JavaScript.</p></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="card">
+    <h3>Number Guessing Game</h3>
+    <p>A Python game where the computer picks a secret number and the player guesses it using “too high” and “too low” hints. Try a JavaScript version of it here.</p>
+    <div class="game">
+      <label for="guess">Guess a number from 1 to 100</label>
+      <div class="row">
+        <input id="guess" type="number" min="1" max="100" inputmode="numeric">
+        <button class="btn" id="guessBtn">Guess</button>
+        <button class="btn ghost" id="resetBtn">New game</button>
+      </div>
+      <p id="result" aria-live="polite">I’m thinking of a number…</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Have an idea or want to connect? Reach me here.</p>
+  <a class="btn" href="mailto:mehulrathore0710@gmail.com">Email me</a>
+  <a class="btn ghost" href="https://www.linkedin.com/in/mehul-rathore-964ba3426" target="_blank" rel="noopener">LinkedIn</a>
+  <a class="btn ghost" href="https://github.com/meehul7" target="_blank" rel="noopener">GitHub</a>
+  <p>mehulrathore0710@gmail.com</p>
+</section>
+</main>
+<footer>© 2026 Mehul Rathore</footer>
+<script src="script.js"></script>
+</body>
+</html>
